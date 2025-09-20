@@ -1,0 +1,18 @@
+# Resume Placeholder
+
+This is a placeholder file for the resume download functionality.
+In a real implementation, you would replace this with the actual PDF resume file.
+
+## Instructions:
+1. Create your resume in PDF format
+2. Replace this file with your actual resume
+3. Name it "resume-meghana-yerramsetti.pdf" or similar
+4. Update the download link in the HeroSection component
+
+## File should include:
+- Contact information
+- Education background
+- Technical skills
+- Project experience
+- Certifications
+- Work experience/internships
